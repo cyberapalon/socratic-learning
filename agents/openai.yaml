@@ -1,0 +1,4 @@
+interface:
+  display_name: "Socratic Learning"
+  short_description: "Study a topic, save a course, and resume in a new chat"
+  default_prompt: "Use $socratic-learning to teach me a topic or continue my saved course."
