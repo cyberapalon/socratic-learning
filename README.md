@@ -51,7 +51,7 @@ Use natural language in your preferred language. These are prompts, not shell co
 | **Harder** or **Easier** | Adjust the challenge. |
 | **Just tell me** | Get the answer to this question. Assisted answers are recorded as such. |
 | **Save state** | Update the five-file course in place. Repeating the request does not duplicate material. |
-| **Continue learning** | Resume the saved lesson, review or exam. |
+| **Continue learning** | Resume an unfinished activity or see the outcome if the plan is finished. |
 | **Review my weak spots** | Practice fragile skills and previously missed ideas with coaching. |
 | **Review joins** | Revisit a particular topic. |
 | **Exam** | Take a short assessment on covered material. |
@@ -63,6 +63,19 @@ Use natural language in your preferred language. These are prompts, not shell co
 Suppose you have just compared two query plans. The tutor asks why the same index works well for a rare value but poorly for a common one. You ask for a hint, then save before answering.
 
 The next conversation restores the pending question and the hint you already received. A correct response to that exercise still counts as assisted. Later, the tutor can check your reasoning with a different data distribution.
+
+## When lessons stop
+
+Each topic closes once you have demonstrated its required skills at the agreed levels. The tutor moves on to the next gap. A later review can uncover a skill worth revisiting.
+
+| Your progress | What “Continue learning” does |
+| --- | --- |
+| You reached 4/5 and the goal is 5/5 | Work on the remaining level 5 skills. |
+| All goals are met, final still pending | Stop lessons and offer the final. Say **Final exam** when you want to take it. |
+| You passed the final | Show your result and wait for your choice. |
+| An exam or review is in progress | Resume the unfinished activity at the saved turn. |
+
+You can ask for a review, raise a 4/5 goal to 5/5 or add a topic explicitly. At 5/5 across the plan, you have reached the maximum. The tutor never raises the goal or adds topics on its own. A new goal keeps your previous results and opens only the work it requires. As with other progress, use **Save state** to keep the outcome for the next chat.
 
 ## How assessment works
 

@@ -26,7 +26,7 @@
 ## Handoff
 
 - Focus: {{ID and objective}}
-- Waiting for: {{learner answer | tutor evaluation | next question | focus choice | completed choice}}
+- Waiting for: {{learner answer | tutor evaluation | next question | focus choice | final choice | completed choice}}
 - Task: {{exact pending question, necessary givens or precise notes anchor}}
 - Last response: {{ungraded answer or relevant attempt}}
 - Support: {{failed attempts, hints and revealed facts}}
